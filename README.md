@@ -23,3 +23,5 @@ Despite the manufacture's website claiming Katy, TX. The [trademark information]
 ### The setup
 Magnet wires connected to jumper wires for convenient access to UART pins. Flash chip can be reliable read/written to via CH341A and a sop8 clip without extraction
 ![Janky setup](https://i.imgur.com/aSjiU7D.png)
+
+Filesystems extract via Binwalk
